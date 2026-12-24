@@ -1,79 +1,89 @@
-# 🏦 Bank Segmentation Analysis (SQL Project)
+# Bank Customer Segmentation Analysis (SQL Project)
 
-This project simulates a real-world banking dataset and performs a series of SQL queries to extract valuable insights about customers, transactions, and geographic activity. It showcases my skills in SQL for data analysis, with a focus on financial data and customer segmentation.
+## Project Overview
 
----
+This project explores simulated banking data using PostgreSQL to analyze customer profiles, account activity, transaction patterns, and regional banking performance.
 
-## Project Objective
+The analysis focuses on understanding customer behaviour, identifying high-value customers, and discovering useful business insights through SQL queries.
 
-To analyze simulated banking data and uncover key insights that can help drive strategic decisions such as:
-- Identifying high-value customers
-- Understanding transaction behaviors
-- Measuring regional banking performance
-- Detecting dormant and underutilized accounts
+## Project Objectives
 
----
+- Identify high-value customers based on transaction activity.
+- Analyze customer spending and transaction behaviour.
+- Evaluate monthly and yearly transaction trends.
+- Identify dormant and underutilized accounts.
+- Compare banking performance across different cities and regions.
 
-## 🛠️ Tools & Technologies
+## Tools & Technologies
 
-- **PostgreSQL** (via pgAdmin)
-- SQL (CTEs, Joins, Aggregations, Window Functions)
+- PostgreSQL
+- pgAdmin 4
+- SQL
+- Common Table Expressions (CTEs)
+- Joins and Aggregations
+- Window Functions
 - Data Simulation using PostgreSQL functions
-
----
 
 ## Project Structure
 
-| Phase | Description |
-|-------|-------------|
-| **1. Data Modeling & Simulation** | Created 3 core tables: `customers`, `accounts`, `transactions` using realistic Nigerian names, cities, account structures, and activity patterns. |
-| **2. Data Querying** | Wrote 12 key SQL queries to extract insights and segment customer/account behavior. |
-| **3. Reporting** | Documented insights with purpose-driven explanations for each query. |
+```text
+Bank-Customer-Segmentation-Analysis/
+│
+├── SQL/
+│   ├── schema_setup.sql
+│   ├── data_generation.sql
+│   └── bank_segmentation_analysis.sql
+│
+├── Documentation/
+│   └── analysis_case_summary.md
+│
+└── README.md
+```
 
----
+## Key SQL Analysis
 
-## 📊 Key SQL Queries & Purposes
+| No. | Analysis | Objective |
+|---|---|---|
+| 1 | Total Spend per Customer | Calculate customer spending |
+| 2 | Salary Trend Analysis | Analyze monthly salary credits |
+| 3 | Most Active Accounts | Identify frequently used accounts |
+| 4 | Transaction Volume | Rank accounts by transaction value |
+| 5 | Monthly Breakdown | Analyze monthly transaction trends |
+| 6 | Yearly Breakdown | Evaluate annual transaction activity |
+| 7 | High-Value Customers | Identify top 20 customers by credit inflow |
+| 8 | Dormant Accounts | Detect accounts without recent activity |
+| 9 | Single Product Customers | Identify customers holding one account |
+| 10 | Transaction Services | Analyze frequently used banking services |
+| 11 | City-wise Performance | Compare customer and transaction activity by city |
+| 12 | Regional Engagement | Compare active and dormant customers across regions |
 
-| No. | Query Title   | Purpose |
-|-----|-------------|---------|
-| 1 | **Total Spend per Customer** | Calculate total amount spent per customer across all accounts. |
-| 2 | **Salary Trend Analysis** | Identify salary credit trends across months. |
-| 3 | **Most Active Accounts (Count)** | Find accounts with the highest number of transactions. |
-| 4 | **Most Active Accounts (Volume)** | Rank accounts by total transaction volume. |
-| 5 | **Monthly Transaction Breakdown** | View total transaction count and volume per month. |
-| 6 | **Yearly Transaction Breakdown** | Track annual transaction growth or decline. |
-| 7 | **Top 20 High-Value Customers** | Rank customers based on credit inflow (e.g., deposits, salary). |
-| 8 | **Dormant Accounts** | Detect customers who’ve had no activity in the last 12 months. |
-| 9 | **Single Product Customers** | Identify customers holding only one account. |
-| 10 | **Most Used Transaction Services** | Discover the most frequent transaction descriptions (e.g., airtime, utility). |
-| 11 | **City-wise Performance** | Measure total volume and number of customers per city. |
-| 12 | **Engagement by Region** | Analyze activity vs dormancy spread across regions. |
+## Bonus Analysis
 
----
+**Highest Spender by City**
 
-## 🌟 Bonus Insight
+Identifies the highest-spending customer in each city to understand regional customer value and support targeted banking strategies.
 
-> **Highest Spender by City**  
-Uncovers the top spending customer in each city to help with targeted relationship management and regional performance boosts.
+## Key Learning Areas
 
----
+- Relational database design and data modeling.
+- SQL joins, grouping, filtering and aggregations.
+- Common Table Expressions and window functions.
+- Date-based transaction analysis.
+- Customer segmentation and financial data analysis.
+- Translating SQL results into business insights.
 
-## 🧠 Key Learnings
+## Project Attribution
 
-- Built and queried a structured banking dataset from scratch.
-- Strengthened core SQL concepts like `JOIN`, `GROUP BY`, `FILTER`, `DATE_TRUNC`, and `CASE WHEN`.
-- Gained deeper understanding of financial data behaviors — transaction types, account lifecycle, regional engagement.
+This project is adapted from the original work by Franklin Analytics.
 
----
+Original repository: https://github.com/franklinanalytics/Bank-Segmentation-Analysis
 
-## 🧑‍💼 About Me
+Modifications and further analysis will be documented as I develop this portfolio project.
 
-I'm a data analyst passionate about financial analytics and customer behavior analysis. My goal is to help businesses make informed decisions using data. This project is part of my journey toward mastering financial data analysis and preparing for real-world data roles in banking and fintech.
+## Author
 
----
+**Ravalika Akula**
 
-## 🔗 Connect With Me
+Aspiring Data Analyst | SQL | Data Analytics | Financial Analytics
 
-- LinkedIn: www.linkedin.com/in/durueke-franklin
-- Portfolio: https://franklinanalytics.github.io/portfolio
-
+GitHub: https://github.com/Ravalika100506
